@@ -1,0 +1,29 @@
+{
+  "continuation": {
+    "all_bytes_match_archive": true,
+    "archive_bytes": 261679,
+    "archive_sha256": "49e166f14d73f5adcbc88657d9894fab80b060dd1b3ba1103104386b32a1ff1d",
+    "bytes": 396287,
+    "directory": "certificates/continuation",
+    "files": 50,
+    "manifest_sha256": "efc2350576741086cc5b42a5ac19a5f11239adf2a355f5c6586c1f4386580a27",
+    "original_archive": "levine_03501_proofs_and_checks.zip"
+  },
+  "format": "levine-github-distribution-provenance-v1",
+  "fresh_continuation_checks": "validation/continuation/summary.json",
+  "fresh_global_audit_receipt": "validation/global_audit/verification_receipt.json",
+  "frozen_sources_changed": false,
+  "full_global_search_repeated_during_packaging": false,
+  "global": {
+    "all_bytes_match_archive": true,
+    "archive_bytes": 120148855,
+    "archive_sha256": "d0d4d14d0d64d2347295ccf1ec9ebc4a9028e92e21c7a44db611171f1b2db2f8",
+    "bytes": 164810766,
+    "directory": "certificates/global",
+    "files": 26855,
+    "manifest_sha256": "339efcde162b31f9165e0b699343aeff688c98ccc45e1f78488f7e2b810a7880",
+    "original_archive": "levine_two_player_certificate(1).zip"
+  },
+  "repository": "https://github.com/sheilman77/levine_hat_problem",
+  "repository_deposit_status": "prepared_for_user_upload"
+}

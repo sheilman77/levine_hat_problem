@@ -1,0 +1,8 @@
+/work/
+/manuscript/*.aux
+/manuscript/*.log
+/manuscript/*.out
+/manuscript/*.toc
+/manuscript/*.fdb_latexmk
+/manuscript/*.fls
+/.DS_Store
